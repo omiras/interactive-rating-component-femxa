@@ -15,6 +15,13 @@ main {
   
 }
 
+.poll__star {
+background-color: hsl(217, 10%, 34%);
+padding: 0.5rem;
+border-radius: 50%;
+
+}
+
 .poll__instructions {
     color: hsl(217, 12%, 63%);
 }
@@ -28,6 +35,11 @@ border-radius: 50%;
 
 padding: 0.5rem;
 text-align: center;
+}
+
+.poll__ratings span:hover {
+background-color: hsl(25, 97%, 53%);
+cursor: pointer;
 }
 
 .poll__ratings{
@@ -48,4 +60,9 @@ border: 0;
 border-radius: 7px;
 padding: 0.5rem;
 font-weight: bold;
+}
+
+.poll__button:hover {
+    background-color: white;
+    cursor: pointer;
 }
