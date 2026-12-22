@@ -1,12 +1,51 @@
-body{
+body {
 
-background-color: hsl(216, 12%, 8%);
+    background-color: hsl(216, 12%, 8%);
 
-color: white;
-font-family: Overpass;
+    color: white;
+    font-family: Overpass;
+    
+}
+
+main {
+    background-color: hsl(213, 19%, 18%);
+    padding: 2rem;
+    margin: 8px;
+    border-radius: 16px;
+  
+}
+
+.poll__instructions {
+    color: hsl(217, 12%, 63%);
+}
+
+.poll__ratings span{
+width: 20px;
+height: 20px;
+background-color: hsl(217, 12%, 63%);
+
+border-radius: 50%;
+
+padding: 0.5rem;
+text-align: center;
+}
+
+.poll__ratings{
+display: flex;
+width: 100%;
+justify-content: space-between;
+
 }
 
 
+.poll__button{
 
-
-
+background-color: hsl(25, 97%, 53%);
+display: inline-block;
+width: 100%;
+margin-top: 2rem;
+border: 0;
+border-radius: 7px;
+padding: 0.5rem;
+font-weight: bold;
+}
